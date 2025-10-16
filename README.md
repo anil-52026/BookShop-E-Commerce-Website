@@ -1,8 +1,9 @@
-# BookShoppingCartMvc (A basic e-comm system for beginners)📚🛒
+# BookShop E-Commerece Website📚🛒
 
-It is a source code of the youtube tutorial on [Build a Full E-commerce Application Using .NET Core 9, SQL Server, MVC | Complete Tutorial](https://youtu.be/_NzPJSofid8?si=jHuiACNd3dxzT1Go). Initially it was designed to explain how shopping cart 🛒 works in dot net core mvc. But now it has more features except payment gateway. A ⭐ in repository is highly appreciated, helps to promote my content.
-
-📢 Initially , this project was built with .net 7. But it is **Upgraded to .net 9.0.** now and I will try to keep it up to date.
+ Developed a fully functional BookStore E-commerce platform using ASP.NET Core MVC for
+ structured and scalable application developmen.Implemented JWT (JSON Web Tokens) for secure and efficient authentication and user session
+ management.Utilized Entity Framework Core for database operations, including LINQ queries and relational data
+ management.
 
 ## Tech stack 🧑‍💻
 
@@ -20,26 +21,9 @@ It is a source code of the youtube tutorial on [Build a Full E-commerce Applicat
 
 **Note:** Every tool and tech is free for personal use. 
 
-## Video tutorial 📺
-
-[Build a Full E-commerce Application Using .NET Core 9, SQL Server, MVC | Complete Tutorial](https://youtu.be/_NzPJSofid8?si=jHuiACNd3dxzT1Go)
-
 ## How to run the project?🌐
 
-### 1. With docker compse (Quickest way)
-
-It is the quickest way to run the application. You don't need to install anything on your system, except docker. Make sure you have installed `Docker` in your machine. Now, run the following command
-
-```bash
-docker compose up -d
-```
-
-- Your application will be served at `http://localhost:8080/`.
-- Admin's `username` and `password` is given below (How to logged-in with admin account??🧑‍💻🧑‍💻).
-
-**Note:** If you want to debug application and want to modify the project, I would recommend to follow the second approach.
-
-### 2. Manually setup every thing (Recommended for developers)
+### 1. Manually setup every thing (Recommended for developers)
 
 Make sure:
 - Dotnet sdk 9.0 or VisualStudio is installed in your machine
@@ -50,7 +34,7 @@ Now, you can follow these steps:
 1. Open the command prompt. Go to a directory where you want to clone this project. Use this command to clone the project.
 
 ```bash
-git clone https://github.com/rd003/BookShoppingCart-Mvc
+git clone https://github.com/anil-52026/BookShop-E-Commerce-Website.git
 ```
 
 2. Go to the directory where you have cloned this project, open the directory `BookShoppingCart-Mvc`. You will find a file with name `BookShoppingCartMvc.sln`. Double click on this file and this project will be opened in Visual Studio.
@@ -173,17 +157,4 @@ password: Admin@123
 
 ![Top Selling Books](./screenshots/22%20top%20selling%20books.jpg)
 
-## Thanks
 
-If you find this repository useful, then consider to leave a ⭐.
-
-Connect with me
-
-👉 YouTube: <https://youtube.com/@ravindradevrani>
-
-👉 Twitter: <https://twitter.com/ravi_devrani>
-
-Become a supporter ❣️:
-You can buy me a coffee 🍵 : <https://www.buymeacoffee.com/ravindradevrani>
-
-Thanks a lot 🙂🙂
